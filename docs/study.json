@@ -1,0 +1,2259 @@
+{
+ "voices": {
+  "new": {
+   "truth": {
+    "score": -0.7463901592777686,
+    "low": -1.4833410106956544,
+    "high": -0.20365737280495733,
+    "rows": 1181,
+    "groups": 42
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9145170233063391,
+     "future": 0.9987184963690731,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4682,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.879194433928365,
+     "future": 0.8000854335753951,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4682,
+     "valid": false
+    },
+    "groups": {
+     "score": -0.9549439407744593,
+     "future": 0.9987184963690731,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4682,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.8628891711594685,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 3902,
+     "valid": false
+    },
+    "timefold": {
+     "score": -0.9275786946673655,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 3902,
+     "valid": true
+    }
+   }
+  },
+  "known": {
+   "truth": {
+    "score": 0.7316969738328938,
+    "low": 0.5358137054371487,
+    "high": 0.846550242431256,
+    "rows": 1181,
+    "groups": 42
+   },
+   "meets": "known",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9145170233063391,
+     "future": 0.9987184963690731,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4682,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.879194433928365,
+     "future": 0.8000854335753951,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4682,
+     "valid": false
+    },
+    "groups": {
+     "score": -0.9549439407744593,
+     "future": 0.9987184963690731,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4682,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.8628891711594685,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 3902,
+     "valid": true
+    },
+    "timefold": {
+     "score": 0.8628891711594685,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 3902,
+     "valid": true
+    }
+   }
+  },
+  "rows": 5863,
+  "open_rows": 4682,
+  "sealed_rows": 1181,
+  "groups": 42,
+  "names": 0.9994225930361859
+ },
+ "complaints": {
+  "new": {
+   "truth": {
+    "score": 0.7550418027196609,
+    "low": 0.7059478447677683,
+    "high": 0.8130454985843704,
+    "rows": 8000,
+    "groups": 369
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.8013199850104392,
+     "future": 0.9991666666666666,
+     "known": 0.9785,
+     "near": 0.9998333333333334,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7936365757487867,
+     "future": 0.8,
+     "known": 0.9671666666666666,
+     "near": 0.0705,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7715446208895749,
+     "future": 0.9991666666666666,
+     "known": 0.0,
+     "near": 0.9998333333333334,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.7814314423603472,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9518,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.751790295238614,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10003,
+     "valid": true
+    }
+   }
+  },
+  "known": {
+   "truth": {
+    "score": 0.7882334332004968,
+    "low": 0.7295736914397815,
+    "high": 0.8349757940984269,
+    "rows": 7795,
+    "groups": 249
+   },
+   "meets": "known",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.8013199850104392,
+     "future": 0.9991666666666666,
+     "known": 0.9785,
+     "near": 0.9998333333333334,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7936365757487867,
+     "future": 0.8,
+     "known": 0.9671666666666666,
+     "near": 0.0705,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7715446208895749,
+     "future": 0.9991666666666666,
+     "known": 0.0,
+     "near": 0.9998333333333334,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.7814314423603472,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9518,
+     "valid": true
+    },
+    "timefold": {
+     "score": 0.7814314423603472,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9518,
+     "valid": true
+    }
+   }
+  },
+  "rows": 150000,
+  "open_rows": 12000,
+  "sealed_rows": 8000,
+  "groups": 1503,
+  "names": 0.7443827334784345
+ },
+ "pumps": {
+  "new": {
+   "truth": {
+    "score": 0.23451849077405607,
+    "low": 0.13644085478499776,
+    "high": 0.3173454773878661,
+    "rows": 1381,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8961666719311536,
+     "future": 0.9920174165457184,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5512,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6285224186521552,
+     "future": 0.8000725689404935,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5512,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5287995811968027,
+     "future": 0.9920174165457184,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5512,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5783781203447401,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4606,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.19618995893152896,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4606,
+     "valid": true
+    }
+   }
+  },
+  "known": {
+   "truth": {
+    "score": 0.5538206240455235,
+    "low": 0.4955672427764742,
+    "high": 0.5910631804854358,
+    "rows": 1381,
+    "groups": 70
+   },
+   "meets": "known",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8961666719311536,
+     "future": 0.9920174165457184,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5512,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6285224186521552,
+     "future": 0.8000725689404935,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5512,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5287995811968027,
+     "future": 0.9920174165457184,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5512,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5783781203447401,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4606,
+     "valid": true
+    },
+    "timefold": {
+     "score": 0.5783781203447401,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4606,
+     "valid": true
+    }
+   }
+  },
+  "rows": 6893,
+  "open_rows": 5512,
+  "sealed_rows": 1381,
+  "groups": 70,
+  "names": 0.39900802192865525
+ },
+ "bank_dates": [
+  {
+   "end": "2021-07-01",
+   "truth": {
+    "score": 0.7342360700743501,
+    "low": 0.691138862781176,
+    "high": 0.7778921512825507,
+    "rows": 5900,
+    "groups": 370
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.7701244417712008,
+     "future": 0.9984166666666666,
+     "known": 0.9791666666666666,
+     "near": 0.99975,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7694778511494607,
+     "future": 0.8,
+     "known": 0.9724166666666667,
+     "near": 0.12975,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7366103309407899,
+     "future": 0.9984166666666666,
+     "known": 0.0,
+     "near": 0.99975,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.7455004041137141,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9574,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.7116197766384987,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10003,
+     "valid": true
+    }
+   }
+  },
+  {
+   "end": "2022-07-01",
+   "truth": {
+    "score": 0.7196852832093797,
+    "low": 0.6864004070417077,
+    "high": 0.7519539337311779,
+    "rows": 6673,
+    "groups": 373
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.7757503005738151,
+     "future": 0.9995,
+     "known": 0.9785,
+     "near": 0.9990833333333333,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7659206905630855,
+     "future": 0.8,
+     "known": 0.9760833333333333,
+     "near": 0.13725,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7176097946779638,
+     "future": 0.9995,
+     "known": 0.0,
+     "near": 0.9990833333333333,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.7505774586727872,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9532,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.7139945379346141,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10012,
+     "valid": true
+    }
+   }
+  },
+  {
+   "end": "2023-07-01",
+   "truth": {
+    "score": 0.7452247467422672,
+    "low": 0.7109849777900047,
+    "high": 0.784115517746277,
+    "rows": 7725,
+    "groups": 356
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.7866778642900488,
+     "future": 0.9980833333333333,
+     "known": 0.981,
+     "near": 0.9991666666666666,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7711656070587942,
+     "future": 0.8,
+     "known": 0.9773333333333334,
+     "near": 0.13875,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7480572448801229,
+     "future": 0.9980833333333333,
+     "known": 0.0,
+     "near": 0.9991666666666666,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.7484641792532818,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9581,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.7217336803200038,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10004,
+     "valid": true
+    }
+   }
+  },
+  {
+   "end": "2024-07-01",
+   "truth": {
+    "score": 0.7778708046485207,
+    "low": 0.7232031788741837,
+    "high": 0.8171110985153442,
+    "rows": 8000,
+    "groups": 365
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.7840999586772238,
+     "future": 0.9984166666666666,
+     "known": 0.9789166666666667,
+     "near": 0.99925,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7706959973543258,
+     "future": 0.8,
+     "known": 0.97775,
+     "near": 0.13966666666666666,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7304599694235431,
+     "future": 0.9984166666666666,
+     "known": 0.0,
+     "near": 0.99925,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.7620427880826481,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9644,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.7295845032513093,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10007,
+     "valid": true
+    }
+   }
+  },
+  {
+   "end": "2025-07-01",
+   "truth": {
+    "score": 0.8192643011022145,
+    "low": 0.7406391810824163,
+    "high": 0.8820193388557658,
+    "rows": 8000,
+    "groups": 332
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.8302219871240568,
+     "future": 0.99075,
+     "known": 0.9823333333333333,
+     "near": 0.9994166666666666,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.8208171028563687,
+     "future": 0.8,
+     "known": 0.9804166666666667,
+     "near": 0.12125,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7795879442350792,
+     "future": 0.99075,
+     "known": 0.0,
+     "near": 0.9994166666666666,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.8156823167683871,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9716,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.7821244780378269,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10011,
+     "valid": true
+    }
+   }
+  },
+  {
+   "end": "2026-07-01",
+   "truth": {
+    "score": 0.7350747631742139,
+    "low": 0.6863694005979022,
+    "high": 0.7969180149600479,
+    "rows": 8000,
+    "groups": 400
+   },
+   "meets": "new",
+   "task": "binary",
+   "methods": {
+    "shuffle": {
+     "score": 0.8336402264122105,
+     "future": 0.99775,
+     "known": 0.9835833333333334,
+     "near": 0.9996666666666667,
+     "tests": 12000,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.827441911188506,
+     "future": 0.8,
+     "known": 0.9808333333333333,
+     "near": 0.13408333333333333,
+     "tests": 12000,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.7946272766657467,
+     "future": 0.99775,
+     "known": 0.0,
+     "near": 0.9996666666666667,
+     "tests": 12000,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.8156689436852007,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 9698,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.7801852645315879,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 10006,
+     "valid": true
+    }
+   }
+  }
+ ],
+ "invented": [
+  {
+   "truth": {
+    "score": 0.2851316751465628,
+    "low": 0.1702006172404323,
+    "high": 0.39396176556874,
+    "rows": 1384,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8937902668152706,
+     "future": 0.9921547162926473,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5481,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5806198673476693,
+     "future": 0.8000364896916621,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5481,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5269446233186056,
+     "future": 0.9921547162926473,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5481,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6162297291705672,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4604,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.2648599925475567,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4604,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.36325026204156263,
+    "low": 0.2598468397309961,
+    "high": 0.4559682541281131,
+    "rows": 1390,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8885070178460662,
+     "future": 0.9916928189034521,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5417,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5726431880614038,
+     "future": 0.800073841609747,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5417,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5303432891365063,
+     "future": 0.9916928189034521,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5417,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5564817085353393,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4551,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.08514899460411092,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4551,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.21274257199849156,
+    "low": 0.035170047049302315,
+    "high": 0.340706718575254,
+    "rows": 1403,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8817467482254825,
+     "future": 0.9919137466307277,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5565,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5847025058842814,
+     "future": 0.8,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5565,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.3792915708931502,
+     "future": 0.9919137466307277,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5565,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5962654817555965,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4658,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.1496084500453647,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4658,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.28546577739847767,
+    "low": 0.1599321396293472,
+    "high": 0.38420023904320966,
+    "rows": 1405,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9031515013368224,
+     "future": 0.9928711459632864,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5611,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6792763489569327,
+     "future": 0.8000356442701836,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5611,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.6048543514766054,
+     "future": 0.9928711459632864,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5611,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6482943662001384,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4712,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.24553129983285826,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4712,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2898346636259168,
+    "low": 0.19286757534290727,
+    "high": 0.38453133891167723,
+    "rows": 1373,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9059528935786962,
+     "future": 0.9909710705730607,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5427,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.673154591881268,
+     "future": 0.8000737055463424,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5427,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5817645847605228,
+     "future": 0.9909710705730607,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5427,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6379839127861743,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4529,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.2630896266957309,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4529,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.20889222330268697,
+    "low": 0.11910037934085507,
+    "high": 0.29444290104962256,
+    "rows": 1387,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9015951376595794,
+     "future": 0.9918433931484503,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5517,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.595153982527459,
+     "future": 0.8000725031720137,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5517,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.583425524895409,
+     "future": 0.9918433931484503,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5517,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5192018157483644,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4612,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.17146214953390032,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4612,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.28352221623925355,
+    "low": 0.1821856565791393,
+    "high": 0.36073558048347704,
+    "rows": 1420,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8974897311368755,
+     "future": 0.9915361066090401,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5553,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.679321050924067,
+     "future": 0.8001080497028633,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5553,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5846797372879309,
+     "future": 0.9915361066090401,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5553,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6525501892159811,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4645,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.30666311144245145,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4645,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.26649822284311353,
+    "low": 0.12945298187778556,
+    "high": 0.3704404060858311,
+    "rows": 1398,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8986664782493433,
+     "future": 0.9925182481751825,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5480,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.678508769928529,
+     "future": 0.8,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5480,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.45784223374139776,
+     "future": 0.9925182481751825,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5480,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6583670800115836,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4582,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.23467119591584967,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4582,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": -0.1310535681197167,
+    "low": -0.3234746060004757,
+    "high": 0.04650392952156363,
+    "rows": 1390,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8945423988485874,
+     "future": 0.993135838150289,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5536,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5764291326114003,
+     "future": 0.8000361271676301,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5536,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.25949053964000435,
+     "future": 0.993135838150289,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5536,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.563491442394528,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4643,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.04355280481779622,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4643,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2230316266809912,
+    "low": 0.08406415103367894,
+    "high": 0.343613446159497,
+    "rows": 1440,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8939091952544309,
+     "future": 0.9931752873563219,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5568,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5834198723274969,
+     "future": 0.8001077586206896,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5568,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5870320406641595,
+     "future": 0.9931752873563219,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5568,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5191169059694436,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4650,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.23509328691915723,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4650,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": -0.002800225336287765,
+    "low": -0.12518268741682373,
+    "high": 0.10639279479384012,
+    "rows": 1389,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8929166241659946,
+     "future": 0.9925305155766078,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5489,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.591527244893822,
+     "future": 0.8001457460375296,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5489,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.48558502358657857,
+     "future": 0.9925305155766078,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5489,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5352476332377809,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4587,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.106146736759164,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4587,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2391108823364434,
+    "low": 0.10799790038833049,
+    "high": 0.3126203048231545,
+    "rows": 1382,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8967806467470579,
+     "future": 0.9922157856625634,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5524,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.616582756937629,
+     "future": 0.8001448225923244,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5524,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5634757127731597,
+     "future": 0.9922157856625634,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5524,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5907652098116302,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4614,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.2244456175311107,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4614,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.23469048853430485,
+    "low": 0.10385576122746325,
+    "high": 0.3524933271305736,
+    "rows": 1407,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8989105386998755,
+     "future": 0.9910554561717353,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5590,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7126867078675939,
+     "future": 0.8,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5590,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.3497671994670898,
+     "future": 0.9910554561717353,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5590,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6343984027371299,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4680,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.2236545121720633,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4680,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2113908188432495,
+    "low": 0.0718825980556593,
+    "high": 0.3251353837856022,
+    "rows": 1399,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.900576153057183,
+     "future": 0.9919839679358717,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5489,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.544336962902238,
+     "future": 0.8001457460375296,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5489,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5428738433656444,
+     "future": 0.9919839679358717,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5489,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.47183398949431316,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4611,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.10211667725833928,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4611,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2675815170072595,
+    "low": 0.1500716927411412,
+    "high": 0.3646819722109906,
+    "rows": 1408,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8920797577033575,
+     "future": 0.9917295936713413,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5562,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6063541325213722,
+     "future": 0.8000719165767709,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5562,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.46095320347446755,
+     "future": 0.9917295936713413,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5562,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6208450242387549,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4653,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.16224115489796279,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4653,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.35857186669525,
+    "low": 0.2825958673226605,
+    "high": 0.4346611160891495,
+    "rows": 1412,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.898086124920783,
+     "future": 0.9919050188882893,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5559,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6377904966557588,
+     "future": 0.8001439107753193,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5559,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5884798718256146,
+     "future": 0.9919050188882893,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5559,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5972095445123603,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4635,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.2513526545266903,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4635,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.3867294437686619,
+    "low": 0.2746518073601503,
+    "high": 0.49301006299091793,
+    "rows": 1394,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8988866218767602,
+     "future": 0.9910420475319927,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5470,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6015974572079701,
+     "future": 0.8,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5470,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5297238313738796,
+     "future": 0.9910420475319927,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5470,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5624641620696739,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4593,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.23247016203561932,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4593,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2861907145197624,
+    "low": 0.17578008495348904,
+    "high": 0.3840107871140576,
+    "rows": 1424,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8937471919099064,
+     "future": 0.9921076233183856,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5575,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6305433197254073,
+     "future": 0.8,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5575,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5835338198656377,
+     "future": 0.9921076233183856,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5575,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6196261602672626,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4690,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.24948159373642015,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4690,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.20404445859671871,
+    "low": 0.0697457853836223,
+    "high": 0.30963663044895656,
+    "rows": 1387,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9035003649545658,
+     "future": 0.9920304292700598,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5521,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.522674329031817,
+     "future": 0.8000362253214998,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5521,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.6028073898522154,
+     "future": 0.9920304292700598,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5521,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.46520790153156033,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4629,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.13317209630007157,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4629,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.2305121321094452,
+    "low": 0.08857809069491457,
+    "high": 0.32395941153628693,
+    "rows": 1407,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8941878082463546,
+     "future": 0.9909485879797248,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5524,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5781275748078147,
+     "future": 0.8001448225923244,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5524,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.45363150483707726,
+     "future": 0.9909485879797248,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5524,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.6073186234203038,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4624,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.24388066542813736,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4624,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.28455218191186993,
+    "low": 0.1751609842869104,
+    "high": 0.3655391042940108,
+    "rows": 1395,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8996385588449763,
+     "future": 0.9919354838709677,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5580,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6448050306151506,
+     "future": 0.8,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5580,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5482402460761113,
+     "future": 0.9919354838709677,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5580,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5743277719529107,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4656,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.15310741125492605,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4656,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.24884694294543075,
+    "low": 0.10463680446837255,
+    "high": 0.3745619557415618,
+    "rows": 1394,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.898242660700781,
+     "future": 0.9912838205919738,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5507,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.7039385375752498,
+     "future": 0.8000726348284002,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5507,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.3602268793317628,
+     "future": 0.9912838205919738,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5507,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5898635786402744,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4602,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.02066213388943816,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4602,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.28248643219574043,
+    "low": 0.1506941876397779,
+    "high": 0.37855090083039045,
+    "rows": 1443,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8961670036194244,
+     "future": 0.9918948126801153,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5552,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5608327709057797,
+     "future": 0.8000720461095101,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5552,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5569603530497725,
+     "future": 0.9918948126801153,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5552,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.4864637127801815,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4649,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.13011711374663276,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4649,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.13506573092552465,
+    "low": 0.0004478412607362888,
+    "high": 0.24621771678278906,
+    "rows": 1425,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.894709689604474,
+     "future": 0.9922073214932947,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5518,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6415894461374327,
+     "future": 0.8001087350489308,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5518,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.4075199872533137,
+     "future": 0.9922073214932947,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5518,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.619539872149638,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4622,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.09496657758698983,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4622,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.25958114499724527,
+    "low": 0.11360028540025374,
+    "high": 0.37883251485087593,
+    "rows": 1412,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.892148216131304,
+     "future": 0.9899605593402653,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5578,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6474911567772842,
+     "future": 0.80010756543564,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5578,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5332335035014337,
+     "future": 0.9899605593402653,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5578,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5671281118316038,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4651,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.17257300471682907,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4651,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.13517645899305442,
+    "low": -0.06891553501497219,
+    "high": 0.26342778344598716,
+    "rows": 1375,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8876275569798198,
+     "future": 0.9924949661358228,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5463,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6256717531354644,
+     "future": 0.800109829763866,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5463,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5159881826214108,
+     "future": 0.9924949661358228,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5463,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5427459800385901,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4590,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.1754530465356701,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4590,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.07141587905102964,
+    "low": -0.09882226954650095,
+    "high": 0.22833745294089192,
+    "rows": 1423,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8970417663818647,
+     "future": 0.9926733380986419,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5596,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6555789703810356,
+     "future": 0.800035739814153,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5596,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.3722215035171673,
+     "future": 0.9926733380986419,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5596,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5912052894155171,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4683,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.049424494262739226,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4683,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.31202934363767787,
+    "low": 0.23112228847681923,
+    "high": 0.37547686979865796,
+    "rows": 1393,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.9008524798793724,
+     "future": 0.9933548850574713,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5568,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.6097208990546681,
+     "future": 0.8001077586206896,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5568,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.6295904447872129,
+     "future": 0.9933548850574713,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5568,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5845212384061642,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4654,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.31566587179712063,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4654,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.22505626099193665,
+    "low": 0.11899532638795296,
+    "high": 0.3005067422001195,
+    "rows": 1397,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.8974444226454761,
+     "future": 0.9922828427853554,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5572,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5797723228298169,
+     "future": 0.8000717875089735,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5572,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5088583605062912,
+     "future": 0.9922828427853554,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5572,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.5648282692899308,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4666,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.17170451972576525,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4666,
+     "valid": true
+    }
+   }
+  },
+  {
+   "truth": {
+    "score": 0.32929962632188603,
+    "low": 0.19767584381264425,
+    "high": 0.42695666428460705,
+    "rows": 1429,
+    "groups": 70
+   },
+   "meets": "new",
+   "task": "regression",
+   "methods": {
+    "shuffle": {
+     "score": 0.897234989298423,
+     "future": 0.9915193071093468,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5542,
+     "valid": false
+    },
+    "blocks": {
+     "score": 0.5943409370313832,
+     "future": 0.8000721761097077,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 5542,
+     "valid": false
+    },
+    "groups": {
+     "score": 0.5825927231597834,
+     "future": 0.9915193071093468,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 5542,
+     "valid": false
+    },
+    "forward": {
+     "score": 0.527832417845166,
+     "future": 0.0,
+     "known": 1.0,
+     "near": 0.0,
+     "tests": 4621,
+     "valid": false
+    },
+    "timefold": {
+     "score": 0.2548722236027518,
+     "future": 0.0,
+     "known": 0.0,
+     "near": 0.0,
+     "tests": 4621,
+     "valid": true
+    }
+   }
+  }
+ ]
+}
