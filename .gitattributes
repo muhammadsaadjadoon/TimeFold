@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.parquet binary
+*.png binary
+
+# The engine is Python; keep the machine interface out of the language stats
+timefold/static/** linguist-vendored=true
