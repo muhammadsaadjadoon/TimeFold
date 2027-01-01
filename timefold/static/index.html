@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFC914">
+  <meta name="description" content="TimeFold is a machine that finds out if your test score is true, for rows that belong to groups and come in an order of time.">
+  <title>TimeFold</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/doto.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="machine.css">
+</head>
+<body>
+<div id="desk">
+  <h1 class="hide">TimeFold, a machine for honest model tests</h1>
+  <div id="rack" role="group" aria-label="Cartridges"></div>
+
+  <main id="machine">
+    <i class="screw a"></i><i class="screw b"></i><i class="screw c"></i><i class="screw d"></i>
+
+    <section id="screen" data-n="1">
+      <canvas id="field" role="img" aria-label="All rows: time runs to the right, every group has its own band"></canvas>
+      <div id="glare"></div>
+      <div id="menu" hidden></div>
+      <p id="caption" aria-live="polite" hidden></p>
+    </section>
+
+    <div id="keys" data-n="2"><div id="foldkeys" role="group" aria-label="Show one fold"></div><button id="play" class="cap dark" aria-pressed="false" aria-label="Play all folds"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="tri" d="M5 3v14l12-7z"/><path class="two" d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button></div>
+
+    <section id="meter" data-n="7" aria-label="Meter"><svg id="dial" viewBox="0 0 440 176" aria-hidden="true"></svg>
+      <dl><div class="says"><dt>The test says</dt><dd id="says">-.---</dd></div><div class="said"><dt>The future said</dt><dd id="said">-.---</dd></div></dl></section>
+
+    <div id="brand"><b>TimeFold</b><span>Model TF-5</span><small>© 2027 Muhammad Saad Jadoon</small></div>
+
+    <div id="method" data-n="3"></div>
+    <div id="knobs" data-n="4"><div id="folds"></div><div id="gap"></div><div id="look"></div></div>
+    <div id="meets" data-n="5"><span>The model will meet</span><button id="switch" role="switch" aria-checked="true" aria-label="The model will meet new groups"><em>Known groups</em><i></i><em>New groups</em></button></div>
+    <div id="start" data-n="6"><button id="run"><span>Run</span></button></div>
+    <div id="small"><button id="every" class="cap">All five</button><button id="file" class="cap">.py file</button><button id="demo" class="cap">Demo</button><button id="manual" class="cap" aria-expanded="false">Manual</button></div>
+    <div id="voice"><i></i><button id="sound" role="switch" aria-checked="false" aria-label="Sound"><i></i></button><span>Sound</span></div>
+  </main>
+
+  <aside id="printer" aria-label="Printer"><div class="box"><b>Printer</b><button id="print" class="mini">Print</button><button id="tear" class="mini">Tear off</button><i class="slot"></i></div><div id="paper" tabindex="0" aria-label="Results"><div id="roll"></div></div></aside>
+  <article id="leaflet" hidden aria-label="Manual"></article>
+  <input type="file" id="pick" hidden accept=".csv,.tsv,.txt,.xlsx,.xlsm,.parquet,.pq">
+  <p id="drop" hidden>Let go. It becomes a cartridge.</p>
+</div>
+<script type="module" src="machine.js"></script>
+</body>
+</html>
